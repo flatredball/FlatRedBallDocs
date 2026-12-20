@@ -68,7 +68,13 @@ The publish step shows `IL2026` and `IL3050` warnings for calls that use reflect
 | `Enum.GetValues(typeof(MyEnum))` | `Enum.GetValues<MyEnum>()` |
 | String-named bindings on Gum Forms controls | The lambda `SetBinding` overloads. See the Gum page linked above. |
 
-String-named bindings on Gum visuals (`GraphicalUiElement.SetBinding(string, string)`) silently stop applying under Native AOT, and FlatRedBall's `GraphicalUiElement` has no lambda overload yet. This is a known limitation. See [issue 2574](https://github.com/vchelaru/FlatRedBall/issues/2574).
+String-named bindings on Gum visuals (`GraphicalUiElement.SetBinding(string, string)`) silently stop applying under Native AOT. Use the lambda overload instead:
+
+```csharp
+scoreText.SetBinding<HudViewModel>(nameof(scoreText.Text), vm => vm.Score);
+```
+
+To pass bindings through a helper or an array, type the parameter as `Expression<Func<HudViewModel, object>>`.
 
 ### Save Files with System.Text.Json
 
