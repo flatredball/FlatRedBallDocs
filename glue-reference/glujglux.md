@@ -753,3 +753,9 @@ Registering factories means entities are found without reflection, which Native 
 ✅ To upgrade to this version, either link to the FlatRedBall Engine source code and update the repository, or update the pre-built binaries through the FlatRedBall Editor.
 
 ❗ Projects that target a framework older than .NET 5 should not update to this version, because the registry code does not compile there.
+
+### Version 80 - Container Render Target Refresh Mode
+
+This version adds `RenderTargetRefreshMode` and `RefreshRenderTarget()` to the generated `ContainerRuntime`. A container with `IsRenderTarget` set re-renders its children into its render target every frame by default. Setting `RenderTargetRefreshMode` to `Manual` renders them once and reuses the result until `RefreshRenderTarget()` is called, which saves the cost of re-rendering a container whose contents rarely change.
+
+✅ To upgrade to this version, either link to the FlatRedBall Engine source code and update the repository, or update the pre-built binaries through the FlatRedBall Editor.
