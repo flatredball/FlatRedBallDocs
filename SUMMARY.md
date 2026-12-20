@@ -326,6 +326,7 @@
   * [Multi-Platform](glue-reference/multi-platform/README.md)
     * [Synced Projects](glue-reference/multi-platform/synced-projects.md)
     * [Changing Main Project Type](glue-reference/multi-platform/changing-main-project-type.md)
+    * [Native AOT](glue-reference/multi-platform/native-aot.md)
     * [Android](glue-reference/multi-platform/glue-how-to-create-a-flatredball-android-project/README.md)
       * [Distribution](glue-reference/multi-platform/glue-how-to-create-a-flatredball-android-project/distribution-on-android.md)
       * [Setup](glue-reference/multi-platform/glue-how-to-create-a-flatredball-android-project/android-setup.md)
