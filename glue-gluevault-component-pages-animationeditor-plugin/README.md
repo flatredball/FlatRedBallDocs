@@ -1,7 +1,7 @@
 # 🏃 Animation Editor
 
 {% hint style="warning" %}
-This documentation covers the AnimationEditor that is bundled with FlatRedBall's FRBDK zip. Although this application is still functional, it is no longer receiving updates. A new AnimationEditor with improved functionality and cross-platform support is available here: [https://github.com/vchelaru/FlatRedBall2/releases/tag/animationeditor-latest](https://github.com/vchelaru/FlatRedBall2/releases/tag/animationeditor-latest)
+This documentation covers the AnimationEditor that is bundled with FlatRedBall's FRBDK zip. Although this application is still functional, it is no longer receiving updates. A new AnimationEditor with improved functionality and cross-platform support is available. See its [documentation](https://docs.flatredball.com/flatredball2/animationeditor/animationeditor) or the [latest release](https://github.com/vchelaru/FlatRedBall2/releases/tag/animationeditor-latest). It also has a command-line tool, [aecli](https://docs.flatredball.com/flatredball2/animationeditor/install#command-line-tool-aecli), for scripts and AI agents.
 {% endhint %}
 
 ### Introduction
