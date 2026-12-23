@@ -1,5 +1,7 @@
 # 🖥️ Downloading FlatRedBall
 
+This page covers the original FlatRedBall. For FlatRedBall2, the next generation of the engine, see the [FlatRedBall2 documentation](https://docs.flatredball.com/flatredball2).
+
 {% tabs %}
 {% tab title="Windows" %}
 ### Prerequisites
